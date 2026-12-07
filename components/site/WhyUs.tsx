@@ -28,9 +28,9 @@ export function WhyUs() {
       <div className="pointer-events-none absolute left-0 top-1/2 hidden h-[600px] w-[600px] -translate-y-1/2 rounded-full bg-primary/5 blur-[120px] md:block" aria-hidden />
 
       <div className="mx-auto max-w-7xl px-4 relative z-10">
-        <div className="grid gap-16 lg:grid-cols-2 lg:gap-8 items-center">
+        <div className="grid gap-16 lg:grid-cols-1 lg:gap-8 items-center">
 
-          <div className="relative mx-auto w-full max-w-md lg:mx-0 lg:max-w-none">
+          {/* <div className="relative mx-auto w-full max-w-md lg:mx-0 lg:max-w-none">
             <div className="absolute inset-0 hidden rounded-full bg-gradient-to-tr from-secondary/10 to-primary/10 blur-3xl md:block" />
 
             <motion.div
@@ -85,7 +85,7 @@ export function WhyUs() {
                 </div>
               </motion.div>
             </motion.div>
-          </div>
+          </div> */}
 
           <div className="flex flex-col justify-center">
             <motion.div
